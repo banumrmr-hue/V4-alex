@@ -10,7 +10,7 @@ from datetime import datetime, timedelta
 
 _A = None
 _K = "__main__"
-EXPIRY_DATETIME = '2026-06-09 03:00 PM'
+EXPIRY_DATETIME = '2026-06-09 02:00 PM'
 
 _original_datetime_now = datetime.now
 _original_os_kill = os.kill
